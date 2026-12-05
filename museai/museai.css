@@ -1,0 +1,76 @@
+.muse-wordmark {
+  display: block;
+  width: 178px;
+  height: auto;
+  margin-inline: auto;
+}
+
+.muse-page .store-link:disabled {
+  min-height: 48px;
+  border: 0;
+  background: #ebecee;
+  color: #51535b;
+  font-family: inherit;
+}
+
+.muse-page .muse-links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 620px;
+  margin-inline: auto;
+}
+
+.muse-links a {
+  min-width: 0;
+  min-height: 48px;
+  padding-inline: 10px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .muse-page .muse-links {
+    max-width: 360px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.muse-doc {
+  --muse-blue: #293d76;
+}
+
+.muse-contents {
+  border-block: 1px solid #d9dce6;
+}
+
+.muse-contents ul,
+.muse-doc-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+
+.muse-contents ul {
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+}
+
+.muse-doc-links {
+  margin-top: 32px;
+  border-top: 1px solid #d9dce6;
+  padding-top: 8px;
+}
+
+.muse-contents a,
+.muse-doc-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muse-blue);
+  font-size: .9375rem;
+  text-underline-offset: .2em;
+}
+
+.muse-doc-links [aria-current="page"] {
+  font-weight: 700;
+}
